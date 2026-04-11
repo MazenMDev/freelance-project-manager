@@ -1,6 +1,6 @@
 import React from "react";
 import RegisterForm from "../components/register/RegisterForm";
-import "../styles/Login.css";
+import "../styles/Login_Register.css";
 import "../index.css";
 
 const Register = () => {

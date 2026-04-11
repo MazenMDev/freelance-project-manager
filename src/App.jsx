@@ -2,6 +2,7 @@ import "./index.css";
 import { AnimatePresence } from "framer-motion";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import PageTransition from "./animations/page_transition";
+import Home from "./pages/HomePage";
 import Login from "./pages/LoginPage";
 import Register from "./pages/RegisterPage";
 
@@ -25,6 +26,14 @@ function App() {
           element={
             <PageTransition>
               <Register />
+            </PageTransition>
+          }
+        />
+        <Route
+          path="/home"
+          element={
+            <PageTransition>
+              <Home />
             </PageTransition>
           }
         />
